@@ -1,0 +1,39 @@
+[
+  {
+    "id": "portfolio",
+    "title": "Portfólio",
+    "description": "Conheça nossa proposta musical",
+    "url": "./assets/documents/portfolio-trio-intermezzo.pdf",
+    "icon": "document",
+    "active": true,
+    "order": 10,
+    "featured": true,
+    "category": "",
+    "target": "_blank"
+  },
+  {
+    "id": "whatsapp",
+    "title": "WhatsApp",
+    "description": "Converse sobre o seu evento",
+    "url": "https://wa.me/5521974503249",
+    "message": "Olá, Trio Intermezzo! Gostaria de conhecer melhor o trabalho de vocês e saber mais sobre as apresentações para eventos.",
+    "icon": "whatsapp",
+    "active": true,
+    "order": 20,
+    "featured": false,
+    "category": "",
+    "target": "_blank"
+  },
+  {
+    "id": "instagram",
+    "title": "Instagram",
+    "description": "",
+    "url": "",
+    "icon": "instagram",
+    "active": true,
+    "order": 30,
+    "featured": false,
+    "category": "",
+    "target": "_blank"
+  }
+]

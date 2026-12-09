@@ -1,0 +1,14 @@
+{
+  "name": "Trio Intermezzo",
+  "namePrefix": "Trio",
+  "description": "Música que transforma momentos em memórias.",
+  "logo": {
+    "src": "./assets/images/logo.webp",
+    "alt": ""
+  },
+  "footer": {
+    "visible": true,
+    "text": "Trio Intermezzo",
+    "location": "Rio de Janeiro"
+  }
+}

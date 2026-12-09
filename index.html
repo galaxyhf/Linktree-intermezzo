@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f6ee">
+  <meta name="color-scheme" content="light">
+  <title>Trio Intermezzo | Música instrumental ao vivo</title>
+  <meta name="description" content="Dois violinos e um teclado. Música instrumental ao vivo para casamentos, cerimônias e eventos no Rio de Janeiro.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="Trio Intermezzo | Música instrumental ao vivo">
+  <meta property="og:description" content="Dois violinos e um teclado. Música instrumental ao vivo para casamentos, cerimônias e eventos no Rio de Janeiro.">
+  <meta property="og:image" content="./assets/images/compartilhamento.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Logotipo do Trio Intermezzo com dois violinos e um teclado em fundo verde-sálvia">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Trio Intermezzo | Música instrumental ao vivo">
+  <meta name="twitter:description" content="Dois violinos e um teclado. Música instrumental ao vivo para casamentos, cerimônias e eventos no Rio de Janeiro.">
+  <meta name="twitter:image" content="./assets/images/compartilhamento.jpg">
+  <meta name="twitter:image:alt" content="Logotipo do Trio Intermezzo com dois violinos e um teclado em fundo verde-sálvia">
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./css/style.css">
+  <script src="./js/main.js" defer></script>
+</head>
+<body>
+  <div class="shell">
+    <main class="layout">
+      <div class="artwork">
+        <img id="brand-logo" class="artwork__logo" src="./assets/images/logo.webp" width="768" height="768" alt="">
+      </div>
+      <div class="content">
+        <header class="intro">
+          <h1 id="brand-name"><span>Trio</span> Intermezzo</h1>
+          <p id="brand-description">Dois violinos e um teclado. Música instrumental para casamentos, cerimônias e eventos.</p>
+        </header>
+        <nav class="directory" aria-label="Links do Trio Intermezzo">
+          <div id="links"></div>
+          <p id="link-status" class="status" role="status" hidden></p>
+          <noscript><p class="status status--no-script">Ative o JavaScript para carregar os links.</p></noscript>
+        </nav>
+      </div>
+    </main>
+    <footer id="footer" class="footer" data-loading>
+      <span id="footer-name"></span>
+      <span id="footer-location" class="footer__location"></span>
+    </footer>
+  </div>
+
+  <template id="link-row">
+    <span class="link-icon"></span>
+    <span class="link-copy">
+      <span class="link-title"></span>
+      <span class="link-description"></span>
+    </span>
+    <span class="link-end"></span>
+  </template>
+</body>
+</html>
